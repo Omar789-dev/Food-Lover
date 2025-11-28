@@ -1,0 +1,508 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+      font-family: "Quicksand", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.contanier{  
+    max-width: 1100px;
+    margin: auto;
+}
+/*utility calsses*/
+.primary-text{
+    color: #e4b95b;
+}
+.btn{
+    display: inline-block;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 14px;
+}
+.btn-primary{
+    color: #fff;
+    border: 1px solid #fff;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 20px;
+
+}
+.btn-secondary{
+    color: #fff;
+    background: #383848;
+    margin-top: 2rem;
+}
+.btn-primary:hover{
+    background-color: #fff;
+    color: black;
+}
+.btn-secondary:hover{
+    background-color: #fff;
+    color: black;
+     transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+/*header strat */
+header{
+    height: 100vh;
+    background: url("img/home_bg.jpeg") center center/cover no-repeat;
+    
+    
+
+}
+#navbar{
+    display: flex;
+    
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: auto;
+   
+
+   
+}
+#navbar img{
+width: 80px;
+margin-left: 100px;
+}
+#navbar ul{
+    display: flex;
+    margin-right: 100px;
+}
+#navbar ul li a{
+padding: 15px 20px;
+color: #fff;
+font-weight: 600;
+transition: all 0.3s ease;
+
+}
+#navbar ul li a:hover{
+    border-bottom: 2px solid #e4b95b ;
+    
+
+}
+header .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+}
+header .content h1{
+    font-size: 40px;
+    color: #fff;
+
+}
+header .content p{
+    margin: 20px 0;
+    color: #fff;
+}
+header::before{
+    content: "";
+    position: absolute;
+    top: 0%;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+header *{
+    z-index: 10;
+}
+
+
+
+/*header end*/
+/*about start*/
+#about{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f4f4;
+}
+#about .title ,#offers .title ,#menu .title{
+    text-align: center;
+    margin-bottom: 4rem;
+
+}
+#about .title h2,#offers .title h2,#menu .title h2
+,#gallary h2{
+    font-size: 40px;
+    
+    margin-bottom: 20px ;
+}
+#about h2 ,#menu h2{
+    color: #383848;
+}
+
+
+#about .title p,
+#menu .title p {
+    font-size: 14px;
+    color: #9a9a9a;
+    font-weight: 600;
+}
+#about .about-content{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+#about .about-content img{
+    width:450px;
+
+}
+#about .about-content p{
+    color: #9a9a9a;
+    margin-right: 7rem ;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/*about end*/
+/*offer strat*/
+#offers{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    background:url("img/offer-background.jpg") center center/cover fixed;
+}
+#offers .title h2{
+    color: #e4b95b;
+}
+#offers .title p{
+    color: #fff;
+    font-weight: 500;
+}
+#offers .offers-items{
+    display:flex ;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+
+}
+#offers .offers-items img{
+    width: 200px;
+}
+#offers .offers-items h3{
+    font-size: 25px;
+    margin: 15px 0;
+
+}
+#offers .offers-items p{
+    font-size: 14px;
+    padding:0 20px;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+#offers .offers-items span{
+    font-size: 18px;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+/*offer end*/
+/*MENI START*/
+#menu{
+    background: #f4f4f4;
+    padding: 5rem 0;
+}
+#menu .menu-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#menu .menu-items .menu-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+
+}
+#menu .menu-items .menu-item img{
+    width: 80px;
+    border-radius: 50%;
+    margin-right: 20px;
+
+}
+#menu .menu-items .menu-item h3{
+    color: #383848 ;
+    border-bottom: 1px solid #c2bdbd;
+    padding: 10px;
+    position: relative;
+}
+#menu .menu-items .menu-item span{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+#menu .menu-items .menu-item p{
+    margin-top: 10px;
+
+}
+#menu .btn{
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    background: #e4b95b;
+    color:#fff ;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+#menu .btn:hover{
+    background: #9a9a9a;
+    color: #111;
+}
+/*daytime start*/
+#daytime{
+    background: url("img/daytime_bg.jpeg") center center/cover fixed no-repeat;
+    color: #fff;
+    text-align: center;
+
+}
+#daytime .daytime-items{
+    display: flex;
+    justify-content: space-evenly;
+   align-items: center;
+    height:40vh ;
+
+} 
+#daytime .daytime-items .daytime-item h3{
+    font-size: 32px;
+    margin: 20px 0 10px;
+
+
+}
+#daytime .daytime-items p{
+    font-weight: 700;
+
+}
+
+
+/*daytime end*/
+/*gallary strat*/
+#gallary{
+    background: url("img/offer-background.jpg") center center/cover fixed no-repeat;
+    padding: 8rem 0 6rem;
+
+}
+#gallary h2{
+    color: #fff;
+    text-align: center;
+}
+#gallary .img-gallary{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap:wrap ;
+}
+#gallary .img-gallary img{
+    width: 280px;
+    height: 200px;
+    border-radius: 15px;
+    margin: 20px;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+#gallary .img-gallary img:hover{
+    opacity: 1;
+    transform:translateY(-10px);
+
+}
+/*gallary end*/
+/*contact strat*/
+#contact{
+    padding: 5rem 0;
+    background: #f4f4f4;
+
+}
+#contact .contanier{
+    max-width: 900px;
+}
+#contact .contact-content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#contact .contact-content .contact-info{
+    width: 50%;
+}
+#contact .contact-content .contact-info div{
+    margin: 30px 0;
+    line-height: 1.6;
+
+}
+#contact .contact-content .contact-info h3{
+    font-size: 28px;
+    color: #383848;
+    margin-bottom: 10px;
+}
+#contact .contact-content .contact-info p{
+    color: #9a9a9a;
+
+}
+#contact .contact-content .contact-info i{
+    color: #e4b95b;
+    margin-right: 5px;
+}
+#contact .contact-content .contact-info a i{
+  
+    
+    
+    color: #c99907;
+   
+    padding: 15px;
+    
+    font-size: 30px;
+    transition: all 0.3s ease;
+    
+    
+
+}
+#contact .contact-content .contact-info a i:hover{
+   
+    color: #383848;
+      transform:translateY(-10px);
+
+}
+form{
+    width: 50%;
+}
+ form input ,textarea{
+display: block;
+width: 100%;
+padding: 20px 15px;
+margin: 20px;
+border: 1px solid #c99907;
+border-radius: 15px;
+background-color: #ffffff;
+}
+#contact .btn{
+    display: block;
+    margin: auto;
+    background: #e4b95b;
+    color: #fff;
+    cursor: pointer;
+    transition:all 0.3S ease ;
+}
+#contact .btn:hover{
+    background-color: #383848;
+}
+
+/*contact end*/
+/*footer strat*/
+#footer{
+    
+    
+    color: #fff;
+    
+
+    background: #383848;
+    text-align: center;
+    padding: 15px 0;
+}
+/*footer end*/
+/*responsevness*/
+/*Medium screen +tablet*/
+@media (max-width:1000px){
+    #navbar img{
+        margin-left: 20px;
+    }
+    #navbar ul{
+        margin-right: 20px;
+    }
+    #navbar ul li a{
+        padding: 10px;
+    }
+    header .content h1{
+        font-size:28px ;
+    }
+    #about{
+        height: auto;
+        padding: 4rem 3rem;
+    }
+    #about .about-content p{
+        margin-right:2rem ;
+    }
+    #about .about-content img{
+    width:250px;
+
+}
+#offers .offers-items img{
+
+    width: 150px;
+}
+#offers .offers-items h3{
+    font-size: 18px;
+  
+}
+#menu .menu-items{
+    display: block;
+    
+}
+#contact .contact-content{
+    flex-direction: column;
+
+}
+@media(max-width:600px){
+    #navbar{
+        flex-direction:column ;
+    }
+    #navbar img{
+        margin-bottom: 20px;
+    }
+    header .content h1{
+        font-size:18px ;
+    }
+    header .content p{
+        font-size: 14px;
+    }
+    #about .about-content{
+        flex-direction: column;
+    }
+    #about .about-content a{
+        margin: 2rem 0;
+    }
+    #about .about-content img{
+        margin: auto;
+    }
+    #offers{
+        height: auto;
+        padding: 30px 10px;
+    }
+    #offers .offers-items{
+        flex-direction: column;
+    }
+    #menu .menu-items .menu-item{
+        margin: 20px 10px;
+    }
+    #daytime .daytime-items{
+        display: block;
+        height: auto;
+        padding: 30px 0;
+    }
+    #daytime .daytime-items .daytime-item{
+        margin-top: 20px;
+    }
+    #contact .contact-content .contact-inf,form{
+        width:80%
+    }
+}
+
+
+}
